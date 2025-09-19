@@ -1,0 +1,976 @@
+[
+  {
+    "number": 46,
+    "title": {
+      "english": "Sing Them Over Again To Me",
+      "isizulu": "Amazwi Amangalisay’"
+    },
+    "sections": [
+      {
+        "type": "verse",
+        "english": [
+          "Sing then over again to me, Wonderful words of life;",
+          "Let me more of their beauty see, Wonderful words of life;",
+          "Words of life and beauty, Teach me faith and duty."
+        ],
+        "isizulu": [
+          "Phinda u ngi hlabelele, Amazw’ okuphila;",
+          "Ma ngi bon’ ubuhle bawo, Amazw’ okuphila;",
+          "Ngamazwi omusa, A yangifundisa"
+        ]
+      },
+      {
+        "type": "chorus",
+        "english": [
+          "Beautiful words, wonderful words,",
+          "Wonderful words of life;",
+          "Beautiful words, wonderful words,",
+          "Wonderful words of life."
+        ],
+        "isizulu": [
+          "Ngamazwi amahle wona, A yamangalisa;",
+          "Ngamazwi amahle wona, A yamangalisa."
+        ]
+      },
+      {
+        "type": "verse",
+        "english": [
+          "Christ the blessed One, gives to all, Wonderful words of life;",
+          "Sinner, list to the loving call, Wonderful words of life;",
+          "All so freely give, Wooing us to heaven,"
+        ],
+        "isizulu": [
+          "uJesu wabapha bonke, Amazw’ okuphila;",
+          "Soni, u yabizwa, yizwa amazw’ okuphila.",
+          "Saphiwa ngesihle, a sisa kuJesu"
+        ]
+      },
+      {
+        "type": "verse",
+        "english": [
+          "Sweetly echo the gospel call, Wonderful of words life;",
+          "Offer pardon and peace to all, Wonderful words of life;",
+          "Jesus, only Saviour, Sanctify forever,"
+        ],
+        "isizulu": [
+          "Ba tshele abantu bonke, amazw’ okuphila;",
+          "A leth’ ukuthula wona, NgoJes’ uMsindisi;",
+          "U yahlambulula Inhliziyo zethu"
+        ]
+      }
+    ]
+  },
+  {
+    "number": 47,
+    "title": {
+      "english": "On Jordan’s Stormy Banks",
+      "isizulu": "Udonga Lwas’ eJordani"
+    },
+    "sections": [
+      {
+        "type": "verse",
+        "english": [
+          "On Jordan’s stormy banks I stand,",
+          "And cast a wish-ful eye.",
+          "To Canaan’s fair and happy land,",
+          "Where my possessions lie"
+        ],
+        "isizulu": [
+          "Ngi yakuma eJordani, Nangaphesheya le!",
+          "Ngi pons’ iso lami kulo, Izwe laseKhenan"
+        ]
+      },
+      {
+        "type": "chorus",
+        "english": [
+          "We will rest in that fair and happy land (by and by).",
+          "Just across on the evergreen shore (ever green shore).",
+          "Sing the song of Moses and the Lamb by and by,",
+          "And dwell with Jesus evermore."
+        ],
+        "isizulu": [
+          "Si zophumula ezweni elihle, Se ku yisikhashanyana nje,",
+          "Si hube ingoma ka Mosi neWundlu; Sibe noJesu phakade."
+        ]
+      },
+      {
+        "type": "verse",
+        "english": [
+          "O’er all those wide extended plains",
+          "Shines one eternal day,",
+          "There Christ, the Sun, forever reigns,",
+          "And scatters night away."
+        ],
+        "isizulu": [
+          "Emagcekeni amahle, A khanya kuphela",
+          "uJesu ilanga lethu U xosh’ ubusuku"
+        ]
+      },
+      {
+        "type": "verse",
+        "english": [
+          "When shall I reach that happy place,",
+          "And be forever blest?",
+          "When shall I see my Father’s face,",
+          "And in his kingdom rest?"
+        ],
+        "isizulu": [
+          "Ngofika nini phezulu, Ngize ngi busiswe!",
+          "Ng’ombona nini uBaba, Ngi phuml’ eMbusweni!"
+        ]
+      },
+      {
+        "type": "verse",
+        "english": [
+          "Fill’d with delight, my ruptured soul",
+          "Would here no longer stay.",
+          "Tho’ Jordan’s waves around me roll,",
+          "Fearless I’d launch away."
+        ],
+        "isizulu": [
+          "I thabile inhliziyo, Ngoba ngi yahamba;",
+          "Noma ngi hanqiwe mina, Ngesibindi ngoya!"
+        ]
+      }
+    ]
+  },
+  {
+    "number": 48,
+    "title": {
+      "english": "Joy By And By",
+      "isizulu": "Thokoza Phambili"
+    },
+    "sections": [
+      {
+        "type": "verse",
+        "english": [
+          "O there’ll be joy when the work is done,",
+          "Joy when the reapers gather home,",
+          "Bringing the sheaves at set of sun",
+          "To the New Jerusalem."
+        ],
+        "isizulu": [
+          "Ekupheleni sothokoza, Se si buthana ekhaya;",
+          "Si leth’ izithungu zethu, eJerusalem’ eNtsha."
+        ]
+      },
+      {
+        "type": "chorus",
+        "english": [
+          "Joy joy, there’ll be joy by and by,",
+          "Joy joy, where the joys never die;",
+          "Joy joy; for the day draweth nigh",
+          "When the workers gather home."
+        ],
+        "isizulu": [
+          "Thokoza, thoko-thokoza, Thokoza, thoko-thokoza",
+          "Ku nge phel’ ukuthokoza Ngob’ usuku buyeza."
+        ]
+      },
+      {
+        "type": "verse",
+        "english": [
+          "Sweet are the songs that we hope to sing,",
+          "Grateful the thanks our hearts shall bring,",
+          "Praising the forever Christ our King,",
+          "In the New Jerusalem."
+        ],
+        "isizulu": [
+          "Ingoma za khona zi mnandi, Si yobonga si ngathuli;",
+          "S’dums’ iNkosi kamnandi, eJerusalem’ eNtsha."
+        ]
+      },
+      {
+        "type": "verse",
+        "english": [
+          "Pure are the joys that await us there,",
+          "Many the golden mansions fair,",
+          "Jesus himself doth them prepare,",
+          "In the New Jerusalem."
+        ],
+        "isizulu": [
+          "Ku si lindele ukwethaba, Izindlu zi ningi khona;",
+          "Zi lungiswe nguY’ uJesu, eJerusalem’ eNtsha."
+        ]
+      }
+    ]
+  },
+  {
+    "number": 49,
+    "title": {
+      "english": "One Sweetly Solemn Thought",
+      "isizulu": "Yinye Inkumbul’ Emnandi"
+    },
+    "sections": [
+      {
+        "type": "verse",
+        "english": [
+          "One sweetly solemn tho’t, Comes to me o’er and o’er!",
+          "I’m nearer to my home today, Than e’er I’ve been before."
+        ],
+        "isizulu": [
+          "Inkumbul’ emnandi, I yabuya kimi;",
+          "Ngi sondel’ ekhaya lami, Ku nokoqala."
+        ]
+      },
+      {
+        "type": "chorus",
+        "english": [
+          "Nearer my home, Nearer my home,",
+          "Nearer my home today, today,",
+          "Than e’er been before"
+        ],
+        "isizulu": [
+          "Ngi sondel’ ekhaya lami;",
+          "Ngi sondel’ ekhaya namhla",
+          "Ku nokokuqala."
+        ]
+      },
+      {
+        "type": "verse",
+        "english": [
+          "Nearer my Father’s home, Where many mansions be!",
+          "Nearer the throne where Jesus reigns,",
+          "Nearer the crystal sea"
+        ],
+        "isizulu": [
+          "Eduze k’uBaba, Ezindlini zAkhe;",
+          "Ku seduze nesiHlalo, Sobukhosi bAkhe."
+        ]
+      },
+      {
+        "type": "verse",
+        "english": [
+          "Nearer my going home, Laying my burdens down,",
+          "Leaving my cross of heavy grief,",
+          "Wearing my starry crown."
+        ],
+        "isizulu": [
+          "Ku duze ngi hambe, Ngi lahle im’thwalo;",
+          "Ngi shiy’ inhlupheko lapha, Ng’amukel’ umqhele."
+        ]
+      }
+    ]
+  },
+  {
+    "number": 50,
+    "title": {
+      "english": "Sweet By And By",
+      "isizulu": "Ku Khona Izwe Elihle"
+    },
+    "sections": [
+      {
+        "type": "verse",
+        "english": [
+          "There’s a land that is fairer than day,",
+          "And by faith we can see it afar;",
+          "For our Father waits over the way",
+          "To prepare us a dwelling place there"
+        ],
+        "isizulu": [
+          "Li khon’ izwe elihl’ impela, Se si bon’ ukukhanya kwalo;",
+          "uBaba wethu u khona le, U yasakhela izindlu ke."
+        ]
+      },
+      {
+        "type": "chorus",
+        "english": [
+          "In the sweet by and by",
+          "We shall meet on that beautiful shore",
+          "In the sweet by and by",
+          "We shall meet on that beautiful shore."
+        ],
+        "isizulu": [
+          "Khona le Pambili Sobuthen’ ezweni elihle",
+          "Khona le Pambili Sobuthen’ ezweni elihle"
+        ]
+      },
+      {
+        "type": "verse",
+        "english": [
+          "We shall sing on that beautiful shore,",
+          "The melodious songs of the blest",
+          "And our spirits shall sorrow no more,",
+          "Not a sigh for the blessing of rest"
+        ],
+        "isizulu": [
+          "Si zohlabel’ ezwen’elihle, Ingoma yeNkosi yakhona;",
+          "Inhliziy’ asize zakhala, Ezweni lelo lokuphumla."
+        ]
+      },
+      {
+        "type": "verse",
+        "english": [
+          "To our bountiful Father above,",
+          "We will offer a tribute of praise,",
+          "For the glorious gift of His love,",
+          "And the blessings that hallow our days"
+        ],
+        "isizulu": [
+          "KuBaba wethu ophezulu; Si zohlokomisa ngodumo;",
+          "Ngale ‘Sipho esing’ uJesu, Imhla yonk’ abe Sibusiso."
+        ]
+      }
+    ]
+  },
+  {
+    "number": 51,
+    "title": {
+      "english": "Baptize Us Anew",
+      "isizulu": "Si Bhaphathize Busha"
+    },
+    "sections": [
+      {
+        "type": "verse",
+        "english": [
+          "Baptize us anew, With power from on high,",
+          "With love, oh refresh us! Dear Savior, draw nigh",
+          "We humbly beseech thee, Lord Jesus we pray",
+          "With love and the spirit baptize us today"
+        ],
+        "isizulu": [
+          "Si bhaphathize ngamandla Akho",
+          "Ngothando si vuse, Jesu ngokwAkho"
+        ]
+      },
+      {
+        "type": "chorus",
+        "english": [
+          "We humbly beseech thee, Lord Jesus we pray",
+          "With love and the spirit baptize us today"
+        ],
+        "isizulu": [
+          "Si yakhuleka, Nkosi si yancenga!",
+          "Ngothando, ngoMoya, si bhaphathize"
+        ]
+      },
+      {
+        "type": "verse",
+        "english": [
+          "Unworthy we cry, Unholy unclean,",
+          "O wash us and cleanse us, from sin’s guilty stain",
+          "We humbly beseech thee, Lord Jesus we pray",
+          "With love and the spirit baptize us today"
+        ],
+        "isizulu": [
+          "A si fanele, O! si ninsila",
+          "Nkosi ma si gezwe, kokubi konke"
+        ]
+      },
+      {
+        "type": "verse",
+        "english": [
+          "O heavenly dove, Descend from on high",
+          "We plead thy rich blessings, In mercy draw nigh",
+          "We humbly beseech thee, Lord Jesus we pray",
+          "With love and the spirit baptize us today"
+        ],
+        "isizulu": [
+          "We, juba lami, Yehlela lapha!",
+          "Si yakuncenga, Mana eduze"
+        ]
+      },
+      {
+        "type": "verse",
+        "english": [
+          "O list the glad voice, From heaven it came",
+          "Thou art my beloved, Well pleased I am",
+          "We praise thee; we bless thee, dear Lamb that was slain",
+          "We laud and adore thee, Amen and Amen"
+        ],
+        "isizulu": [
+          "Lalel’ ilizwi!, lasezulwini",
+          "U thandeka kimi, Ngi yajabula"
+        ]
+      }
+    ]
+  },
+  {
+    "number": 52,
+    "title": {
+      "english": "Come, Thou Fount Of Every Blessing",
+      "isizulu": "Woza Mthombo"
+    },
+    "sections": [
+      {
+        "type": "verse",
+        "english": [
+          "Come, thou fount of every blessing,Tune my heart to sing thy grace;",
+          "Streams of mercy, never ceasing, call for songs of loudest praise.",
+          "Teach me ever to adore thee, may I still thy goodness prove,",
+          "While the hope of endless glory, Fills my heart with joy and love."
+        ],
+        "isizulu": [
+          "Woza, Mthombo wez’ busiso, Wena wokudunyiswa;",
+          "Imifula eyomusa, I fanel’ ukubongwa;",
+          "Ngi fundis’ ukuhlonipha, Umusa wAkho kimi;",
+          "Eyam’ inhiziyo y’ophe, Ngothando lwAkho kimi."
+        ]
+      },
+      {
+        "type": "verse",
+        "english": [
+          "Here I raise my Ebenezer, hither by thy help I’ve come;",
+          "And I hope by thy good pleasure, Safely to arrive at home.",
+          "Jesus sought me when a stranger, Wand’ring from the fold of God;",
+          "He to rescue me from all danger, Interposed his precious blood"
+        ],
+        "isizulu": [
+          "Mina ngi zozifunela, Ilitshe lokuphepha;",
+          "Ngomsa wAkho ngothembela, Ekufiken’ ekhaya;",
+          "uJesu wangingenisa, Emhlambini owAkhe",
+          "Engozini ngasindiswa, Ngalo igazi lAkhe."
+        ]
+      },
+      {
+        "type": "verse",
+        "english": [
+          "O, to grace how great a debtor, daily I’m constrained to be!",
+          "Let thy goodness like a fetter; Bind me closer still to thee;",
+          "Prone to wander, Lord I feel it, Prone to leave the God I love,",
+          "Here’s my heart, O, take and seal it; Seal it for thy courts above."
+        ],
+        "isizulu": [
+          "Ngi necala elikhulu, Ngomusa owangipha;",
+          "Vumel’ ukulunga Krestu, Ku ngi buyise namhla;",
+          "‘Nkosi, ngi ses’ebubini, Ngi thoba phambi kwakho;",
+          "Nansi inhliziyo yami, Beka uphawu lwAkho."
+        ]
+      }
+    ]
+  },
+  {
+    "number": 53,
+    "title": {
+      "english": "Holy Spirit, Faithful Guide",
+      "isizulu": "Moya oNgcwele, Mholi oThembekayo"
+    },
+    "sections": [
+      {
+        "type": "verse",
+        "english": [
+          "Holy Spirit, faithful Guide, Ever near the Christian’s side,",
+          "Gently lead us by the hand, Pilgrims in a desert land,",
+          "Weary souls for e’er rejoice, When they hear that sweetest voice,",
+          "Whisper softly, “Wand’rer, come! Follow me I’ll guide thee home"
+        ],
+        "isizulu": [
+          "Wena Moy’ oiNgcwele, Seku kad’ u lindile,",
+          "Ngesandla ma ngi holwe, Mina mhambi ehlane;",
+          "Okhathele a bonge Izwi loduduzayo;",
+          "Nyenyeza, Mhambi woza, Ngokuqondis’ ekhaya"
+        ]
+      },
+      {
+        "type": "verse",
+        "english": [
+          "Ever present, truest friend, Ever near thine aid to land,",
+          "Leave us not to doubt and fear, Groping on in darkness drear,",
+          "When the storms are raging sore, Hearts grow faint, and hopes give o’er,",
+          "Whispering softly, “Wand’rer come! Follow me I’ll guide thee home."
+        ],
+        "isizulu": [
+          "Mhlobo Wen’ osizayo, U yathand’ ozamayo,",
+          "U ngasishiyi lapha, Kakhulu si yesaba,",
+          "Nxa izulu liduma, NgakuWe, ngokweyama;",
+          "Nyenyeza, Mhambi woza, Ngokuqondis’ ekhaya"
+        ]
+      },
+      {
+        "type": "verse",
+        "english": [
+          "When our days of toil shall cease, Waiting still for sweet release,",
+          "Nothing left but heaven and prayer, Wond’ring if our names are there",
+          "Wading deep the dismal flood, Pleading naught but Jesus’ blood.",
+          "Whisper softly, “Wand’rer come, follow me I’ll guide thee home”"
+        ],
+        "isizulu": [
+          "Nkosi yethu enkulu, Si qondise phezulu,",
+          "Ngokukhuleka kwethu, Noma amabiz’ ethu;",
+          "A khon’ ezulwini na? Izwi li yaphendula:",
+          "Mhambi, mhambi, woza la, Ngokuqondis’ ekhaya"
+        ]
+      }
+    ]
+  },
+  {
+    "number": 54,
+    "title": {
+      "english": "One Thing I Know Of The Lord",
+      "isizulu": "Inhliziyo Ehlanziweyo"
+    },
+    "sections": [
+      {
+        "type": "verse",
+        "english": [
+          "One thing I of the Lord desire, For all my paths have miry been,",
+          "Be it by water or by fire, O make me clean, O make me clean"
+        ],
+        "isizulu": [
+          "Into engiyifisayo, Indlela yam’eqondile;",
+          "Nezilingo zi yashisa, Ng’hlambulule, ng’hlambulule."
+        ]
+      },
+      {
+        "type": "chorus",
+        "english": [
+          "So wash me Thou without, within,",
+          "Or purge with fire, If that must be,",
+          "No matter how, if only sin",
+          "Die out in me, die out in me."
+        ],
+        "isizulu": [
+          "Ngi hlambulule phakathi, Noma ngomlilo ngovuma;",
+          "Noma ku njani, Angali Isono ma sif’ impela."
+        ]
+      },
+      {
+        "type": "verse",
+        "english": [
+          "If clearer visions Thou impart, Grateful and glad my soul shall be,",
+          "But yet to have a purer heart, Is more to me, Is more to me."
+        ],
+        "isizulu": [
+          "Nxa ngi bona ukukhanya, Ngi yathaba emoyeni;",
+          "Ngi fun’ inhliziyo entsha Kuhle kimi, kuhle kimi."
+        ]
+      },
+      {
+        "type": "verse",
+        "english": [
+          "Yes, only as this heart is clean, May larger vision yet be mine,",
+          "For mirrored in Thy life are seen, The things divine, The things divine"
+        ],
+        "isizulu": [
+          "Ngi fis’ ukudel’ okubi, Ngi nomthwalo, se ngi file;",
+          "Ubuhle kimina buphi? Ngi ngcolile, ngi ngcolile."
+        ]
+      },
+      {
+        "type": "verse",
+        "english": [
+          "I watch to shun the miry way, And snatch the springs of guilty thot’,",
+          "But watch and struggle as I may, Pure I am not, Pure I am not."
+        ],
+        "isizulu": [
+          "Uma kuthe lenhliziyo, Ya thand’ ukukulandela;",
+          "Ng’enze ngibe ngophilayo Ngibe ngcwele, ngibe ngcwele."
+        ]
+      }
+    ]
+  },
+  {
+    "number": 55,
+    "title": {
+      "english": "Are You Washed In The Blood?",
+      "isizulu": "U-ke Waya KuJesu Na?"
+    },
+    "sections": [
+      {
+        "type": "verse",
+        "english": [
+          "Have been to Jesus for the cleansing pow’r?",
+          "Are you washed in the blood of the Lamb?",
+          "Are you fully trusting in His grace this hour? Are you washed in the blood of the Lamb?"
+        ],
+        "isizulu": [
+          "U-ke waya kuJesu wahlanziswa? U gezil’ egazin’ leWundlu?",
+          "U yawuthemba umusa wAkhe na? U gezil’ egazin’ leWundlu?"
+        ]
+      },
+      {
+        "type": "chorus",
+        "english": [
+          "Are you wash’d in the blood?",
+          "In the soul-cleansing blood of the Lamb?",
+          "Are your garments spotless, are they white as snow!",
+          "Are you wash’d in the blood of the Lamb?"
+        ],
+        "isizulu": [
+          "U mhlope Njengeqhwa? U gezil’ egazin’ leWundlu?",
+          "Inhliziyo yakh’ imhlophe njengeqhwa? U gezil’ egazin’ leWundlu"
+        ]
+      },
+      {
+        "type": "verse",
+        "english": [
+          "Are you walking daily by the Saviour’s side?",
+          "Are you wash’d in the blood of the Lamb?",
+          "Do you rest each moment in the Crucified?",
+          "Are you wash’d in the blood of the Lamb?"
+        ],
+        "isizulu": [
+          "U yahamb’ imihla yonke noJesu? U gezil’ egazin’ leWundlu?",
+          "U yaphumla njalo-njalo kuKrestu - U gezil’ egazin’ leWundlu?"
+        ]
+      },
+      {
+        "type": "verse",
+        "english": [
+          "When the bridegroom cometh will your robes be white?",
+          "Are you wash’d in the blood of the Lamb?",
+          "Will your soul be ready for the mansions bright?",
+          "Are you wash’d in the blood of the Lamb?"
+        ],
+        "isizulu": [
+          "Nxa uMyen’ ebuya u yobamhlope? U gezil’ egazin’ leWundlu?",
+          "Nezindlu, kambe, u suzilindeke? U gezil’ egazin’ leWundlu?"
+        ]
+      },
+      {
+        "type": "verse",
+        "english": [
+          "Lay aside the garments that are stained with sin,",
+          "Are you wash’d in the blood of the Lamb?",
+          "There’s a fountain flowing for the soul unclean,",
+          "O be wash’d in the blood of the Lamb!"
+        ],
+        "isizulu": [
+          "Lahla ingub’ eyoniwe yisono U gezw’ egazini leWundlu?",
+          "U khona uMthombo ogelezayo, Woza egazini leWundlu"
+        ]
+      }
+    ]
+  },
+  {
+    "number": 56,
+    "title": {
+      "english": "Lord, I’m Coming Home",
+      "isizulu": "Nkosi, Ngi Yeza Ekhaya"
+    },
+    "sections": [
+      {
+        "type": "verse",
+        "english": [
+          "I’ve wandered far away from God, now I’m coming home;",
+          "The paths of sin too long I’ve trod, Lord, I’m coming home."
+        ],
+        "isizulu": [
+          "Ngi zulile kude, Nkosi,",
+          "Se ngi yabuya",
+          "Ngi dinwe yizono zami",
+          "Nkosi, ngi yeza"
+        ]
+      },
+      {
+        "type": "chorus",
+        "english": [
+          "Coming home, coming home, Never more to roam;",
+          "Open wide Thine arms of love; Lord I’m coming home."
+        ],
+        "isizulu": [
+          "Ngi yeza ekhaya, Se ngi khathele",
+          "Vul’ ingalo zothando, Nkosi ng’amkele"
+        ]
+      },
+      {
+        "type": "verse",
+        "english": [
+          "I’ve wasted many precious years, Now I’m coming home;",
+          "I now repent with bitter tears; Lord, I’m coming home."
+        ],
+        "isizulu": [
+          "Kade ngi cita im’nyaka, Se ngi yabuya;",
+          "Manje, se ngi yaphenduka Nkosi, ngi yeza ."
+        ]
+      },
+      {
+        "type": "verse",
+        "english": [
+          "I’m tired of sin and straying, Lord, Now I’m coming home;",
+          "I’ll trust Thy love, believe Thy word; Lord, I’m coming home."
+        ],
+        "isizulu": [
+          "Ngi dinwe ukulahleka, Se ngi yabuya;",
+          "Ngi themba ilizwi lAkho, Nkos, ngi yeza."
+        ]
+      },
+      {
+        "type": "verse",
+        "english": [
+          "My only hope, my only plea, Now I’m coming home;",
+          "That Jesus died, and died for me; Lord, I’m coming home."
+        ],
+        "isizulu": [
+          "Ngi ncenga ngokukwethemba, Se ngi yabuya;",
+          "uJesu wafela mina, Nkosi ngi yeza."
+        ]
+      },
+      {
+        "type": "verse",
+        "english": [
+          "Lord, cleanse me now from every sin,",
+          "Now I’m coming home;",
+          "Make me as white as snow within,",
+          "Lord, I’m coming home."
+        ],
+        "isizulu": [
+          "Nkosi, hlanzisisa mina, Se ngi yabuya;",
+          "Ma ngi bemhlope njengeqhwa, Nkosi, ngi yeza."
+        ]
+      }
+    ]
+  },
+  {
+    "number": 57,
+    "title": {
+      "english": "“Whosoever Heareth”",
+      "isizulu": "Lowo Ozwayo"
+    },
+    "sections": [
+      {
+        "type": "verse",
+        "english": [
+          "“Whosoever heareth”, shout, shout the sound!",
+          "Send the blessed tidings all the world around;",
+          "Spread the joyful news wherever man is found;",
+          "“Whosoever will may come.”"
+        ],
+        "isizulu": [
+          "Lowo ozwayo maka memeze;",
+          "Ivangeli ma li zungeze izwe.",
+          "Lapho ku khon’ abantu ku menyezwe,",
+          "Othandayo mak’ eze!"
+        ]
+      },
+      {
+        "type": "chorus",
+        "english": [
+          "“Whosoever will, whosever will,”",
+          "Send the proclamation over vale and hill;",
+          "“Tis a loving Father calls the wand’rer home;”",
+          "“Whosoever will may come.”"
+        ],
+        "isizulu": [
+          "Low’ othandayo, makasheshise;",
+          "A memezel’ indab’ ezintabeni,",
+          "uBab’ uyabiza odukileyo,",
+          "Othandayo mak’ eze!"
+        ]
+      },
+      {
+        "type": "verse",
+        "english": [
+          "“Whosoever cometh need not delay,",
+          "Now the door is open, enter while you may;",
+          "Jesus is the true, the only Living Way;",
+          "“Whosoever will may come.”"
+        ],
+        "isizulu": [
+          "Wena ozayo sheshisa phela;",
+          "Umnyango u savuliwe, wongena.",
+          "uJesu u thi: Ngi yiNdlela mina;",
+          "Othandayo mak’ eze"
+        ]
+      },
+      {
+        "type": "verse",
+        "english": [
+          "“Whosoever will,” the promise secure,",
+          "“Whosoever will,” for ever must endure;",
+          "“Whosoever will,” Tis life for ever more;",
+          "“Whosoever will may come.”"
+        ],
+        "isizulu": [
+          "“Whosoever will,” the promise secure,",
+          "“Whosoever will,” for ever must endure;",
+          "“Whosoever will,” Tis life for ever more;",
+          "“Whosoever will may come.”"
+        ]
+      }
+    ]
+  },
+  {
+    "number": 58,
+    "title": {
+      "english": "All Hail The Power Of Jesus’ Name",
+      "isizulu": "Bayethe, Nkosi Ya Makosi"
+    },
+    "sections": [
+      {
+        "type": "verse",
+        "english": [
+          "All hail the pow’r of Jesus’ name! Let angels prostrate fall;",
+          "Bring forth the royal diadem, And crown Him Lord of all;",
+          "Bring forth the royal diadem, And crown Him Lord of all."
+        ],
+        "isizulu": [
+          "Bayethe! Ku Jes’ iNkosi, Zi thob’ ingelosi;",
+          "Maka thweswe umqhele, Kuthiwe, Bayethe!",
+          "Maka thweswe umqhele, Kuthiwe, Bayethe!"
+        ]
+      },
+      {
+        "type": "verse",
+        "english": [
+          "Ye chosen seed of Israel’s race, A remnant weak and small;",
+          "Hail Him who saves you by His grace, And crown Him Lord of all.",
+          "Hail Him who saves you by His grace, And crown Him Lord of all."
+        ],
+        "isizulu": [
+          "Nina enikethiweyo, Nsal’ eyingcosana",
+          "Hloniphani Owafayo, Kuthiwe, Bayethe!",
+          "Hloniphani Owafayo, Kuthiwe, Bayethe!"
+        ]
+      },
+      {
+        "type": "verse",
+        "english": [
+          "Let ev’ry kindred, ev’ry tribe, On this terrestrial ball;",
+          "To Him all majesty ascribe, And crown Him Lord of all;",
+          "To Him all majesty ascribe, And crown Him Lord of all."
+        ],
+        "isizulu": [
+          "Makuthi bonk’ abezizwe, Abakulelizwe",
+          "Ba mukhothamele Yena, Kuthiwe Bayethe!",
+          "Ba mukhothamele Yena, Kuthiwe Bayethe!"
+        ]
+      },
+      {
+        "type": "verse",
+        "english": [
+          "O that with yonder sacred throng, We at His feet may fall;",
+          "We’ll join the everlasting song, And crown Him Lord of all;",
+          "We’ll join the everlasting song, And crown Him Lord of all."
+        ],
+        "isizulu": [
+          "O that with yonder sacred throng, We at His feet may fall;",
+          "We’ll join the everlasting song, And crown Him Lord of all;",
+          "We’ll join the everlasting song, And crown Him Lord of all."
+        ]
+      }
+    ]
+  },
+  {
+    "number": 59,
+    "title": {
+      "english": "Jesus, Lover Of My Soul",
+      "isizulu": "Jesu Mthandi wo Moya Wami"
+    },
+    "sections": [
+      {
+        "type": "verse",
+        "english": [
+          "Jesus, lover of my soul, Let me to Thy bosom fly;",
+          "While the billows near me roll, While the tempest still is high!",
+          "Hide me, O my Saviour hide, Till the storm of life be past;",
+          "Safe into the haven guide, Oh, receive my soul at last!"
+        ],
+        "isizulu": [
+          "Jes’ othand’ umoya wam’, Ngi vume ngize kuWe;",
+          "Nxa izilingo zonke, Noko zi ngi hanqile.",
+          "Ma ngi sithele ngaWe; Wena Msindisi wami.",
+          "Ekupheleni thata; Nank’ umphefumlo wami."
+        ]
+      },
+      {
+        "type": "verse",
+        "english": [
+          "Other refuge have I none. Hangs my helpless soul on Thee;",
+          "Leave, O leave me not alone, Still support and comfort me;",
+          "All my trust on Thee is stayed, All my help from Thee I bring;",
+          "Cover my defenceless head, With the shadow of Thy wing."
+        ],
+        "isizulu": [
+          "Jesu, ngi yasintula, Sona isiphephelo.",
+          "Uze u ngangishiyi, KuWe ngi yasondela.",
+          "O, Msizi wami nguWe, iThemba lami lonke.",
+          "Ngembes’ ikhanda lami, Ngazo impiko zakho."
+        ]
+      },
+      {
+        "type": "verse",
+        "english": [
+          "Thou, O Christ, art all I want, More than all in Thee I find;",
+          "Raise the fallen, cheer the faint, Heal the sick and lead the blind;",
+          "Just and holy is Thy name; I am all unrighteousness;",
+          "Vile and full of sin I am, Thou art full of truth and grace."
+        ],
+        "isizulu": [
+          "Ngi fisa Wena wedwa, Krestu Msindisi wami;",
+          "Mvusi webawileyo, Melaphi weziguli.",
+          "NguWe wedwa oNgcwele, Kimi ngokubi konke.",
+          "Ngi yenyanyeka mina, Wen’ u gcwele okuhle."
+        ]
+      },
+      {
+        "type": "verse",
+        "english": [
+          "Plenteous grace with Thee is found, Grace to cover all my sin;",
+          "Let the healing streams abound, Make and keep me pure within;",
+          "Thou of life the fountain art, Freely let me take of Thee;",
+          "Spring Thou up within my heart, Rise to all eternity!"
+        ],
+        "isizulu": [
+          "Ngi bona um’sa kuWe, Wokhungihlambulula.",
+          "Ngenziwe ngaphakathi, Ngi hlale ngi cwebile.",
+          "Mthombo wokuphila kwam’, Ngi nathise ngesihle.",
+          "Hlal’ enhliziyweni yam’ Kuze kube phakade."
+        ]
+      }
+    ]
+  },
+  {
+    "number": 60,
+    "title": {
+      "english": "Jesus, Thou Joy Of Loving Hearts",
+      "isizulu": "Jesu Njabulo Yenhliziyo Enothando"
+    },
+    "sections": [
+      {
+        "type": "verse",
+        "english": [
+          "Jesus, thou joy of loving hearts! Thou fount of life! Thou light of men",
+          "From the best bliss that earth imparts, We turn unfill’d to thee again."
+        ],
+        "isizulu": [
+          "Jesu Mthandi wenhliziyo,",
+          "Muthimbo wokusindisa;",
+          "Ku lazo zonke izinto",
+          "Si yakukhalela thina."
+        ]
+      },
+      {
+        "type": "verse",
+        "english": [
+          "We taste thee, O thou Living Bread, And long to feast upon thee still;",
+          "We drink of thee, the Fountain-head, And thirst our souls from thee to fill."
+        ],
+        "isizulu": [
+          "Jesu u y’isinkwa sethu,",
+          "Si nike si phile ngaso,",
+          "Si zonatha emthonjeni,",
+          "Ukuze si kholisiswe."
+        ]
+      },
+      {
+        "type": "verse",
+        "english": [
+          "Our restless spirits yearn for thee, Where’er our changeful lot is cast,",
+          "Glad, when thy gracious smile we see, Blest, when our faith can hold thee fast."
+        ],
+        "isizulu": [
+          "Jesu sazalw’ esonweni,",
+          "Sa si banjwe ekufeni;",
+          "Si kholwa ngamandla Akho,",
+          "Ukusisindisa ngAwo."
+        ]
+      },
+      {
+        "type": "verse",
+        "english": [
+          "O Jesus, ever with us stay; Make all our moments calm and bright;",
+          "Chase the dark night of sin away, Shed o’er the world thy holy light."
+        ],
+        "isizulu": [
+          "Jesu woz’ u hlale nathi,",
+          "Lungis’ ukuphila kwethu;",
+          "Xosh’ ubumnyama besono,",
+          "Ku sal’ ezwen’ ukukhanya."
+        ]
+      }
+    ]
+  }
+]
+
+
